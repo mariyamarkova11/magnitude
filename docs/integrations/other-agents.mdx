@@ -16,6 +16,10 @@ Magnitude runs an OpenAI-compatible API on this computer. **Connect** points sup
 
 If the app asks for a full endpoint URL instead of a base URL, use `http://127.0.0.1:10100/inference/v1/chat/completions`.
 
+### Atomic Agent
+
+In the [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) desktop app, open **Settings → Models → Cloud → Add a provider**, choose **OpenAI-compatible API (custom base URL)**, and enter the base URL above and a model ID from `/inference/v1/models`. Atomic Agent counts a server you add this way as a Cloud provider, so pick it in the model menu to use it.
+
 ## Anthropic-compatible apps
 
 Use `http://127.0.0.1:10100/inference/anthropic` as the base URL. Requests must include `max_tokens`.
